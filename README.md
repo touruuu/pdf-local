@@ -1,5 +1,7 @@
 # PDFLocal
 
+**[Open the Live Demo](https://touruuu.github.io/pdf-local/)**
+
 **v0.1.0 Experimental MVP** · Developed by [Aaron Reglos Salvador](https://github.com/touruuu)
 
 Arrange, merge and split PDFs in a browser tab. PDFLocal runs from a local server and processes documents on your device. You can preview the result before downloading a new copy.
@@ -57,7 +59,7 @@ flowchart LR
 
 ### Privacy
 
-The server delivers static assets, including the PDF.js worker. The app has no upload endpoint, telemetry or saved session. Its content security policy sets `connect-src 'none'`. **Clear workspace** reloads the tab and discards edits. Downloads and browser history can remain on disk. See [security guidance](SECURITY.md).
+GitHub Pages receives ordinary web requests for the demo. For local use, follow the setup above. Both versions deliver static assets, including the PDF.js worker. The browser processes selected files locally. The app has no upload endpoint, telemetry or saved session. Its content security policy sets `connect-src 'none'`. **Clear workspace** reloads the tab and discards edits. Downloads and browser history can remain on disk. See [security guidance](SECURITY.md).
 
 ## Testing
 
@@ -84,3 +86,7 @@ The [engineering benchmark](docs/benchmark.md) records **11/11 manual functional
 - Measure memory use on image-heavy PDFs and evaluate additional browsers.
 
 See the [changelog](CHANGELOG.md). No software license has been selected.
+
+## GitHub Pages
+
+Pushes to `main` run the unit tests and build with `npm run build -- --mode pages`. Vite uses `/pdf-local/` for the demo and `/` for the default local build. Only the static build output is deployed. To preview the demo build locally, run `npm run start -- --mode pages` and visit [the project subpath](http://127.0.0.1:4173/pdf-local/).
