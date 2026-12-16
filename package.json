@@ -1,0 +1,6 @@
+{
+  "name":"pdflocal","private":true,"version":"0.1.0","type":"module",
+  "scripts":{"build":"tsc --noEmit && vite build","start":"vite preview --host 127.0.0.1 --strictPort","test":"vitest run tests/model.test.ts","test:e2e":"playwright test"},
+  "dependencies":{"pdf-lib":"1.17.1","pdfjs-dist":"6.5.438"},
+  "devDependencies":{"typescript":"7.0.2","vite":"8.4.4","vitest":"5.1.2","@playwright/test":"1.66.0"}
+}

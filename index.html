@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; font-src blob: data:; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PDFLocal · Page editor</title>
+</head>
+<body>
+<header><strong>PDFLocal</strong><span>● On this device</span></header>
+<main>
+<h1>Arrange your PDF</h1>
+<p>Files stay in this tab. Add PDFs in merge order, then select a page to edit.</p>
+<output id="status" aria-live="polite">Ready for a PDF</output>
+<fieldset disabled>
+<section>
+<label>Add PDFs<input type="file" multiple accept="application/pdf,.pdf"></label>
+<h2 id="count">Pages</h2>
+<select size="6" aria-label="Page list"></select>
+<div id="actions"><button>Earlier</button><button>Later</button><button>Rotate</button><button>Delete</button></div>
+<hr>
+<h2>Save a copy</h2>
+<button id="all">Export all / Merge</button>
+<label>Page numbers or ranges<input id="ranges" placeholder="1-2, 3" maxlength="600"></label>
+<small>Extract into one PDF or split at each comma.</small>
+<div><button id="extract">Extract</button><button id="split">Split</button></div>
+<nav aria-label="Downloads"></nav>
+<button id="reset">Clear workspace</button>
+</section>
+<article><h2 id="title">Preview</h2><div id="paper">Your page will appear here</div></article>
+</fieldset>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body></html>
